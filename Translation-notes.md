@@ -1,24 +1,45 @@
 Spoilers ahoy throughout!
 
+## The game's title
+The Japanese name simply means "Animal Land Murder Case".
+
+I had already settled on the name Animalville for the setting of the story -- more on that in a bit -- so I considered calling the game "The Animalville Horror". I do still like this title much more, but it's not really a horror story, nor was the murder more horrific than your everyday shooting. It also doesn't include the phrase "Animal Land", so people who have heard of the original would have trouble recognizing it.
+
+I also considered names like "The Animal Land Murder Mystery", but "Murder in Animal Land" is perfect: it sounds dramatic, yet maintains recognizability. Anyone who knows the name "Animal Land Satsujin Jiken" and what it means will immediately recognize it.
+
 ## Characters and their names
 Virtually all of the character names are obvious plays on animal names. We translated them accordingly.
 
-* Andy: Originally Oidon. I pulled the name Andy out of a hat, probably because it sounded a bit like Oidon. The word "oidon" means "I/me" in Kagoshima dialect, but Oidon does not speak in a dialect. He does, however, refer to himself in the third person, so this might have been a subtle joke.
-* Renard: Originally Gonkichi. "Gon" and "kon" are noises foxes make in Japanese. -kichi is just an element added to make it sound like somebody's name. I asked the romhacking.net IRC channel what we should call him and they came up with "Renard", which is French for "fox". There is also a fox named "Reynard" (with a "y") as the subject of traditional European folklore. I arbitrarily gave him the surname Fox; he originally had no surname. Truth be told, I'm still not particularly fond of the name Renard, but it would be tough coming up with a more foxy name.
-* Kit: Originally Kokon. "Ko-" is a diminutive prefix meaning "little" or "offspring". A fox's offspring is a kit. Easy peasy.
-* Red: Originally Konta. The "-ta" doesn't mean anything I know of. I decided to call him Red, both because he's red, and because the red fox is a species of fox.
-* Bunnie: Originally Pyonko. "Pyon" is the sound a bunny makes when it hops, and "-ko" is a very common suffix for Japanese girl names. For a while I considered naming her Amy, but I decided she deserved a rabbity name, so I named her Bunnie. I'll freely admit I took the name from the Sonic the Hedgehog character Bunnie Rabbot. I also considered "Bonnie", which sounds like "bunny" but is also a real name, but I just don't like how it sounds, and the player might not notice the connection.
-* Peru: Originally Peruu. I'm thinking she's supposed to be a Persian cat, which in Japanese is "perusha", hence the name.
-* Pokey: Originally Taaji. I'm pretty sure "Taaji" is from _taatoru_, which is the English word "turtle" rendered in Japanese. It isn't the normal Japanese word for turtle, which is "kame", but the word "taatoru" is well known enough that it's used to refer to the Teenage Mutant Ninja Turtles, for example.
-* Ling-Ling: Originally Rinrin, but this is just the Japanese rendering of Ling-Ling, a popular name for pandas both in real life and in fiction. Pandas are Chinese, so they get Chinese names. I had to shorten her nametag to "Ling" to make it fit, and for that reason I considered just calling her "Ms. Ling" throughout the game, but I decided to stick with Ling-Ling.
-* Tyger: Originally Dorakure. The Japanese word for "tiger" is "tora", and "dora" is probably meant to bring the word "tora" to mind. I originally considered "Drago" or "Drake", because they sound like "Dorakure", but those names clearly suggest a dragon, not a tiger. I also considered "Tyson", which keeps the "ti" sound in "tiger", but also because, well... what else would you call a large beast capable of biting your ear off?
-* Teddy: Originally Beasu. The English word "bear" comes out "bea" or "beaa" in Japanese. Given the absence of eyelashes and breasts, I'm guessing this is meant to be a guy, so the name Teddy seemed appropriate. Then again, Bunnie also lacks breasts and eyelashes, and she's clearly a girl, if only because the script says so. So it's possible I've guessed wrong, but there's no way to know. He or she actually looks feminine to me, but then, so do several other male characters in the game.
-* Koala: Originally, well, Koala. No mystery here.
-* Nuki: Originally, well, Nuki. He's a tanuki. No mystery here.
-* Vixen: Originally Tsuneko. The name is a bit misleading because "neko" means "cat", but make no mistake, she's a fox; the proper way to read it is "tsune" (from _kitsune_, "fox") plus the feminine suffix "-ko". A vixen is a female fox.
+Andy: Originally Oidon. I pulled the name Andy out of a hat, probably because it sounded a bit like Oidon. The word "oidon" means "I/me" in Kagoshima dialect, but Oidon does not speak in a dialect. He does, however, refer to himself in the third person, so this might have been a subtle joke.
+
+Renard: Originally Gonkichi. "Gon" and "kon" are noises foxes make in Japanese. -kichi is just an element added to make it sound like somebody's name. I asked the romhacking.net IRC channel what we should call him and they came up with "Renard", which is French for "fox". There is also a fox named "Reynard" (with a "y") as the subject of traditional European folklore. I arbitrarily gave him the surname Fox; he originally had no surname. Truth be told, I'm still not particularly fond of the name Renard, but it would be tough coming up with a more foxy name.
+
+Kit: Originally Kokon. "Ko-" is a diminutive prefix meaning "little" or "offspring". A fox's offspring is a kit. Easy peasy.
+
+Red: Originally Konta. The "-ta" doesn't mean anything I know of. I decided to call him Red, both because he's red, and because the red fox is a species of fox. I might also have been thinking of comedian Redd Foxx.
+
+Bunnie: Originally Pyonko. "Pyon" is the sound a bunny makes when it hops, and "-ko" is a very common suffix for Japanese girl names. For a while I considered naming her Amy, but I decided she deserved a rabbity name, so I named her Bunnie. I'll freely admit I took the name from the Sonic the Hedgehog character Bunnie Rabbot. I also considered "Bonnie", which sounds like "bunny" but is also a real name, but I just don't like how it sounds, and the player might not notice the connection.
+
+Peru: Originally Peruu. I'm thinking she's supposed to be a Persian cat, which in Japanese is "perusha", hence the name.
+
+Pokey: Originally Taaji. I'm pretty sure "Taaji" is from _taatoru_, which is the English word "turtle" rendered in Japanese. It isn't the normal Japanese word for turtle, which is "kame", but the word "taatoru" is well known enough that it's used to refer to the Teenage Mutant Ninja Turtles, for example.
+
+Ling-Ling: Originally Rinrin, but this is just the Japanese rendering of Ling-Ling, a popular name for pandas both in real life and in fiction. Pandas are Chinese, so they get Chinese names. I had to shorten her nametag (the name that appears when she speaks) to "Ling" to make it fit, and for that reason I considered just calling her "Ms. Ling" throughout the game, but I decided to stick with Ling-Ling.
+
+Tyger: Originally Dorakure. The Japanese word for "tiger" is "tora", and "dora" is probably meant to bring the word "tora" to mind. I originally considered "Drago" or "Drake", because they sound like "Dorakure", but those names clearly suggest a dragon, not a tiger. I also considered "Tyson", which keeps the "ti" sound in "tiger", but also because, well... what else would you call a large beast capable of biting your ear off?
+
+Teddy: Originally Beasu. The English word "bear" comes out "bea" or "beaa" in Japanese. Given the absence of eyelashes and breasts, I'm guessing this is meant to be a guy, so the name Teddy seemed appropriate. Then again, Bunnie also lacks breasts and eyelashes, and she's clearly a girl, if only because the script says so. So it's possible I've guessed wrong, but there's no way to know. He or she actually looks feminine to me, but then, so do several other male characters in the game.
+
+Koala: Originally, well, Koala. Nothing to see here, move along.
+
+Nuki: Another name straight from the original game. He's a tanuki. No mystery here.
+
+Vixen: Originally Tsuneko. The name is a bit misleading because "neko" means "cat", but make no mistake, she's a fox; the proper way to read it is "tsune" (from _kitsune_, "fox") plus the feminine suffix "-ko". A vixen is a female fox.
 
 ## Intro
 The intro was in a region that had a very limited amount of space for text. However, I noticed that the Japanese wording was very repetitive. After I cut it down, the translated text fit fine without having to be compressed or relocated.
+
+In Japanese, the village isn't mentioned by a proper name; it's called "doubutsu no mura", or "village of animals". It's not a big leap from there to Animalville. But if the village is Animalville, then what is Animal Land? The name Animal Land appears in the script once and only once (in a dialogue with Koala), and the phrase "doubutsu no mura" only appears here. I've decided Animalville is a city and Animal Land is like a state or country.
 
 ## Password screen
 There were some simplifications here, since the text had to fit in a certain amount of space and I didn't want to bother with relocating it. For instance, the English version has Andy ask, "What's the file's name?", but a more accurate translation would be, "What was the file's name again, boss?". It's not really a big loss, and we often made similar edits throughout the main script even when there were no such space concerns anyway.

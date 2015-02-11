@@ -1,4 +1,4 @@
-Spoilers ahoy throughout!
+This is merely supplemental information; in no way should this guide be necessary to complete the game. Therefore, **spoilers ahoy throughout!**
 
 ## The game's title
 The Japanese name simply means "Animal Land Murder Case".
@@ -56,6 +56,8 @@ Since my main motivation was screen space, I used a font designed to maximize it
 Formatting the text took a lot of thought. At first I decided on an overly complicated solution I was too lazy to code -- it involved making a version of Atlas that would be smart enough to wrap lines, the rationale being it would be useful for future projects as well -- so I ended up sitting on the game for a year and a half. Eventually I picked it back up and used a much simpler solution, which was writing a linewrapping algorithm in ASM. I had a few false starts at it, but I had it complete within a couple of days. Sometimes you should just Keep It Simple, Stupid.
 
 ## Chapter 1
+Right off the bat, we have a case of culture clash: Andy is smoking a cigar. These days, here in the west, good guys don't smoke. They especially don't smoke in children's media. Censorship is one area where I make an exception to my general rule of doing what an official localization might have done. That said, I decided to avoid profanity, since the game didn't have any -- in fact, Japanese doesn't have any -- and profanity is even more out of place in a kid's game than smoking is. (You'll notice that in the original, uncensored versions of Looney Tunes shorts, characters may smoke, but they'll never say "hell" or "damn".) We'll discuss profanity more later.
+
 When you examine the chair, Andy just says, "Rather big chair." A more literal translation would be, "It's a rather big chair, boss." It's a tiny difference, but this sort of trimming down is done throughout the script. Why? Well, first it was because I was concerned about ROM space and screen space. Both of these ceased to be concerns after I'd already translated the first two chapters, because I'd expanded the ROM to get more ROM space and implemented a proportional font to get more screen space. I'd also developed a mental image of Andy as a gruff detective, the kind who usually doesn't use more words than necessary to get his point across. So it was also a way to give him more personality. Yes, it's an arbitrary change in personality, but now at least he has one.
 
 I should mention I had to resist the temptation to make him talk like Sam from Sam & Max. Yes, they're both canine detectives, and I like Sam & Max, but let's keep 'em separate.
@@ -69,6 +71,8 @@ There's apparently unused text in the game that suggests that Andy finds a naugh
 At the end you finally go to headquarters. I debated with myself for a while whether the sign should say "POLICE" or "ALPD" (Animal Land Police Department). The Japanese text originally said "keisatsu", meaning "police".
 
 ## Chapter 2
+No doubt an official localization would have changed the onigiri and other Japanese food to donuts and whatnot. And if I were making an official localization, to be distributed via Virtual Console or something, I probably would. But most people playing this translation would be aware that it's a translation, and they have some idea of what an onigiri is. So changing the food seemed unnecessary.
+
 At headquarters we run into a menu item naming issue. There are two items whose names I don't like, "check" and "ponder". "Check" can be used either to pull up a quick dossier or to actually check a character you're interrogating. I would prefer that it say "Dossiers" when nobody is present, since that's what it does, but it wouldn't be worth the effort to make the text change depending on the situation.
 
 There's a pun involving the weird ヌ symbol here. When Andy asks him what it is, Kit says, "nanika ga nutto dete kita to ka", which could mean "some kind of 'nu' appeared or something" or "something suddenly appeared or something". I think it's a weak pun even in Japanese, to say nothing of how it looks in English.

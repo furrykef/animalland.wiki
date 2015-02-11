@@ -36,6 +36,11 @@ Nuki: Another name straight from the original game. He's a tanuki. No mystery he
 
 Vixen: Originally Tsuneko. The name is a bit misleading because _neko_ means "cat", but make no mistake, she's a fox; the proper way to read it is "tsune" (from _kitsune_, "fox") plus the feminine suffix _-ko_. A vixen is a female fox, and also the name of one of Santa Claus's reindeer, so it has some precedence as name.
 
+## Splash screen
+The Japanese version says in English, "This is GRAVE MESSAGE for MSX USER'S by ENIX." Yep, they had a superfluous apostrophe. What's really bizarre is the name "Grave Message" is never used anywhere else inside or outside the game. Why does the game say this? Hell, why does this screen exist at all? The game's title and publisher are already given on the title screen.
+
+I originally wanted to replace this with a full-screen splash screen with translation credits and the translation's homepage URL. But as I was hacking the title screen for a bugfix, I noticed how easy it would be to just put the URL under the copyright notice on the title screen. So I did. I decided the homepage would be sufficient to provide the translation credits, and that meant the splash screen would be largely superfluous. It seemed a good place to identify the translation's version number, though, so that's what I used it for.
+
 ## Intro
 The intro was in a region that had a very limited amount of space for text. However, I noticed that the Japanese wording was repetitive. After I cut it down, the translated text fit fine without having to be compressed or relocated.
 
@@ -67,6 +72,8 @@ Early on, Andy finds a scrap of paper with a symbol that looks like a badly writ
 When the player looks at the chair in the English version, Andy says, "This chair and this desk go well together, don't they? But there's no pair that fits better than you and I. Platonically speaking, of course." This is a pretty straight translation of the Japanese, except for the last sentence, which I threw in because I found it amusing. I don't think the original Japanese line was meant to be read with any homoerotic subtext, but the player would probably read some into it anyway, so I felt it was best to acknowledge it in a dismissive fashion.
 
 There's an object that, if you look at it a second time, it says in Japanese, "However many times you look, it's the same." I translated this as, "The more you look, the more it stays the same," a play on, "The more things change, the more things stay the same." It says the same thing as the Japanese version, but it's a little more flavorful. This version is mildly quotable, whereas the literal translation is completely forgettable.
+
+Similarly, if you try using the "show" command before picking up an item, in the English version, Andy will say, "You have nothing to show and no one to show it to." I like how the use of "it" suggests that "nothing" is a thing you could show something, like you have nothing to show, and no one to show your nothing to.
 
 There's apparently unused text in the game that suggests that Andy finds a naughty magazine. This would be in the study, but it's unclear where it could be found. It's not in the safe or drawer, which text later in the game makes clear you're not supposed to be able to open yet.
 

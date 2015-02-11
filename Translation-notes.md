@@ -66,6 +66,8 @@ Early on, Andy finds a scrap of paper with a symbol that looks like a badly writ
 
 When the player looks at the chair in the English version, Andy says, "This chair and this desk go well together, don't they? But there's no pair that fits better than you and I. Platonically speaking, of course." This is a pretty straight translation of the Japanese, except for the last sentence, which I threw in because I found it amusing. I don't think the original Japanese line was meant to be read with any homoerotic subtext, but the player would probably read some into it anyway, so I felt it was best to acknowledge it in a dismissive fashion.
 
+There's an object that, if you look at it a second time, it says in Japanese, "However many times you look, it's the same." I translated this as, "The more you look, the more it stays the same," a play on, "The more things change, the more things stay the same." It says the same thing as the Japanese version, but it's a little more flavorful. This version is mildly quotable, whereas the literal translation is completely forgettable.
+
 There's apparently unused text in the game that suggests that Andy finds a naughty magazine. This would be in the study, but it's unclear where it could be found. It's not in the safe or drawer, which text later in the game makes clear you're not supposed to be able to open yet.
 
 At the end you finally go to headquarters. I debated with myself for a while whether the sign should say "POLICE" or "ALPD" (Animal Land Police Department). The Japanese text originally said "keisatsu", meaning "police".

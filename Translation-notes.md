@@ -10,7 +10,7 @@ I also considered names like "The Animal Land Murder Mystery", but "Murder in An
 ## Characters and their names
 Virtually all of the character names are obvious plays on animal names. We translated them accordingly.
 
-Andy: Originally Oidon. I pulled the name Andy out of a hat, probably because it sounded a bit like Oidon. The word _oidon_ means "I/me" in Kagoshima dialect, but Oidon does not speak in a dialect and this may be a coincidence. He does, however, refer to himself in the third person, so this might have been a subtle joke.
+Andy: Originally Oidon. I pulled the name Andy out of a hat, probably because it sounded a bit like Oidon. (Not that that matters; I'm just explaining my train of thought here.) The word _oidon_ means "I/me" in Kagoshima dialect, but Oidon does not speak in a dialect and this may be a coincidence. He does, however, refer to himself in the third person, so this might have been a subtle joke.
 
 Renard: Originally Gonkichi. _Gon_ and _kon_ are noises foxes make in Japanese, and _-kichi_ is just an element added to make it sound like somebody's name. I asked the romhacking.net IRC channel what we should call him and they came up with "Renard", which is French for "fox". There is also a fox named "Reynard" (with a "y") as the subject of traditional European folklore. I arbitrarily gave him the surname Fox; he originally had no surname. Truth be told, I'm still not particularly fond of the name Renard, but it would be tough coming up with a more foxy name.
 
@@ -28,13 +28,13 @@ Ling-Ling: The name リンリン would normally be romanized Rinrin, but this is
 
 Tyger: Originally Dorakure. The Japanese word for "tiger" is "tora", and "dora" is probably meant to bring the word "tora" to mind. I originally considered "Drago" or "Drake", because they sound like "Dorakure". Those names clearly suggest a dragon, not a tiger, but the name of his cafe _is_ Dragon. I also considered "Tyson", which keeps the "ti" sound in "tiger", but also because, well... what else would you call a large beast capable of biting your ear off?
 
-Teddy: Originally Beasu. The English word "bear" comes out "bea" or "beaa" in Japanese. Given the absence of breasts and eyelashes, I'm guessing this is meant to be a guy, so the name Teddy seemed appropriate. Then again, Bunnie also lacks breasts and eyelashes, and she's clearly a girl, if only because the script says so. So it's possible I've guessed wrong, but there's no way to know. He or she actually looks feminine to me, but then, so do several other male characters in the game.
+Teddy: Originally Beasu. The English word "bear" comes out _bea_ or _beaa_ in Japanese. Given the absence of breasts and eyelashes, I'm guessing this is meant to be a guy, so the name Teddy seemed appropriate. Then again, Bunnie also lacks breasts and eyelashes, and she's clearly a girl, if only because the script says so. So it's possible I've guessed wrong, but there's no way to know. He or she actually looks feminine to me, but then, so do several other male characters in the game.
 
 Koala: Originally, well, Koala. Nothing to see here, move along.
 
 Nuki: Another name straight from the original game. He's a tanuki. No mystery here.
 
-Vixen: Originally Tsuneko. The name is a bit misleading because "neko" means "cat", but make no mistake, she's a fox; the proper way to read it is "tsune" (from _kitsune_, "fox") plus the feminine suffix "-ko". A vixen is a female fox.
+Vixen: Originally Tsuneko. The name is a bit misleading because _neko_ means "cat", but make no mistake, she's a fox; the proper way to read it is "tsune" (from _kitsune_, "fox") plus the feminine suffix _-ko_. A vixen is a female fox, and also the name of one of Santa Claus's reindeer, so it has some precedence as name.
 
 ## Intro
 The intro was in a region that had a very limited amount of space for text. However, I noticed that the Japanese wording was repetitive. After I cut it down, the translated text fit fine without having to be compressed or relocated.

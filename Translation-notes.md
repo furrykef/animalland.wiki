@@ -48,6 +48,13 @@ The "Password:" prompt originally said "file's name". I didn't want players to t
 
 The passwords are all named after animals. I chose exotic animals that most people would not guess, such as the Kakapo. (This particular choice was inspired by the book Last Chance to See, by Douglas Adams.)
 
+## General in-game stuff
+The menu at the upper right is the main reason why I bothered to program a proportional font. There was no way I could fit some of the text otherwise, and using a proportional font _hugely_ increases the number of letters I can fit into the available space. Of course, as a side benefit, I got to use the proportional font for the game's text as well.
+
+Since my main motivation was screen space, I used a font designed to maximize it. (The font is my own custom variant of a font by Tauwasser. I ended up changing it enough that it's hard to recognize as such, though.) Still, a small handful of letters are slightly wider than they could be, because I thought they looked better that way. So long as I could still fit everything in the menus, I didn't mind.
+
+Formatting the text took a lot of thought. At first I decided on an overly complicated solution I was too lazy to code -- it involved making a version of Atlas that would be smart enough to wrap lines, the rationale being it would be useful for future projects as well -- so I ended up sitting on the game for a year and a half. Eventually I picked it back up and used a much simpler solution, which was writing a linewrapping algorithm in ASM. I had a few false starts at it, but I had it complete within a couple of days. Sometimes you should just Keep It Simple, Stupid.
+
 ## Chapter 1
 Early on, Andy finds a scrap of paper with a symbol that looks like a badly written katakana ヌ ("nu"). This is the first letter of Nuki, a character later in the game. Hence I translated this as a badly written letter "N". When Andy observes he cannot read anything past this weird ヌ, he says, "too bad... uu, wan wan!" "Uu" is clearly some noise of dismay or frustration, and "wan wan" is the Japanese equivalent of "bow wow". I thought "bow wow" sounded a little too silly and too random, so I used "grrowf!", which still expresses frustration, sounds dog-like, and isn't too silly. Andy never goes "wan wan" again in the entire game.
 
@@ -58,6 +65,8 @@ There's apparently unused text in the game that suggests that Andy finds a naugh
 At the end you finally go to headquarters. I debated with myself for a while whether the sign should say "POLICE" or "ALPD" (Animal Land Police Department). The Japanese text originally said "keisatsu", meaning "police".
 
 ## Chapter 2
+At headquarters we run into a menu item naming issue. There are two items whose names I don't like, "check" and "ponder". "Check" can be used either to pull up a quick dossier or to actually check a character you're interrogating. I would prefer that it say "Dossiers" when nobody is present, since that's what it does, but it wouldn't be worth the effort to make the text change depending on the situation.
+
 There's a pun involving the weird ヌ symbol here. When Andy asks him what it is, Kit says, "nanika ga nutto dete kita to ka", which could mean "some kind of 'nu' appeared or something" or "something suddenly appeared or something". I think it's a weak pun even in Japanese, to say nothing of how it looks in English.
 
 ## Chapter 3

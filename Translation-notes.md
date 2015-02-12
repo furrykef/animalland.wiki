@@ -89,7 +89,11 @@ There's apparently unused text in the game that suggests that Andy finds a naugh
 At the end you finally go to headquarters. I debated with myself for a while whether the sign should say "POLICE" or "ALPD" (Animal Land Police Department). The Japanese text originally said "keisatsu", meaning "police".
 
 ## Chapter 2
-No doubt an official localization would have changed the onigiri and other Japanese food to donuts and whatnot. And if I were making an official localization, to be distributed via Virtual Console or something, I probably would. But most people playing this translation would be aware that it's a translation, and they have some idea of what an onigiri is. So changing the food seemed unnecessary.
+No doubt an official localization would have changed the onigiri and other Japanese food to donuts and whatnot. And if I were making an official localization, to be distributed via Virtual Console or something, I probably would. But most people playing this translation would be familiar with stuff like onigiri, so changing the food seemed unnecessary.
+
+Still, at this point I feel I should point out why localizers often change these things. The popular perception is that localizers think their audience is too stupid or ignorant to know what an onigiri is. I think this is usually not the main reason. I think they do it to avoid breaking suspension of disbelief. Asking yourself "What's that thing?" or telling yourself "Oh, it's that weird Japanese food again" is a distraction; it reminds you that you're watching a TV show or playing a game, and a translated one at that. You're supposed to be focusing on the story or the gameplay experience! Meanwhile, hamburgers or donuts don't prompt such responses and the viewer or player goes on his merry way.
+
+That said, [it's even more distracting when localizers half-ass it](https://www.youtube.com/watch?v=vWgxH2KG4ts). I can't imagine what they were thinking when they did this. I can only guess they originally intended to edit the images but ran out of time or money after dubbing the dialogue.
 
 At headquarters we run into a menu item naming issue. There are two items whose names I don't like, "check" and "ponder". "Check" can be used either to pull up a quick dossier or to actually check a character you're interrogating. I would prefer that it say "Dossiers" when nobody is present, since that's what it does, but it wouldn't be worth the effort to make the text change depending on the situation.
 

@@ -58,6 +58,8 @@ The "Password:" prompt originally said "file's name". I didn't want players to t
 
 The passwords are all named after animals. I chose exotic animals that most people would not guess, such as the Kakapo. (This particular choice was inspired by the book Last Chance to See, by Douglas Adams.)
 
+The password for the ending, which is never given in-game, was えンディング, which is the English word "ending" in katakana, but with the first letter in hiragana instead, making it much harder to guess. I decided to use the password "IMACHEAT", a tribute to the same code in SimCity 2000, where it gave you money. I also considered "[XYZZY](https://en.wikipedia.org/wiki/Xyzzy_%28computing%29)", but it's too easily guessed by people who have heard of it.
+
 ## General in-game stuff
 The menu at the upper right is the main reason why I bothered to program a proportional font. There was no way I could fit some of the text otherwise, and using a proportional font _hugely_ increases the number of letters I can fit into the available space. Of course, as a side benefit, I got to use the proportional font for the game's text as well.
 

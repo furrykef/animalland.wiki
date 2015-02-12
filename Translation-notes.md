@@ -25,7 +25,7 @@ Red: Originally Konta. The _-ta_ doesn't mean anything I know of. I decided to c
 
 Bunnie: Originally Pyonko. _Pyon_ is the sound a bunny makes when it hops, and _-ko_ is a very common suffix for Japanese girl names. For a while I considered naming her Amy, but I decided she deserved a rabbity name, so I named her Bunnie. I'll freely admit I took the name from the Sonic the Hedgehog character Bunnie Rabbot. I also considered "Bonnie", which sounds like "bunny" but is also a real name, but I just don't like how it sounds, and the player might not notice the connection.
 
-Peru: Originally Peruu. I'm thinking she's supposed to be a Persian cat, which in Japanese is "perusha", hence the name.
+Persia: Originally Peruu. She's apparently supposed to be a Persian cat, which in Japanese is _**peru**sha_. I couldn't think of a name that sounded like Persian or Persia without actually being "Persia", so I just went with it. Before I figured out the meaning of the name, I simply called her Peru.
 
 Pokey: Originally Taaji. I'm pretty sure "Taaji" is from _taatoru_, which is the English word "turtle" rendered in Japanese. It isn't the normal Japanese word for turtle, which is "kame", but it is sometimes used anyway, especially for sea turtles. Turtles are slow, so I called him Pokey. I also have a cat named Poki, which may have influenced me. The original name I came up for him was Lentulus, which I still prefer. In addition to being a real Roman name, it suggests the Latin/Romance word _lente_, "slow". But it's a very in-jokey thing, and it'd be more consistent to use a simple name.
 
@@ -102,7 +102,7 @@ There's a pun involving the weird ヌ symbol here. When Andy asks him what it is
 ## Chapter 3
 In chapter 2, asking a character about Renard brings up a prompt, "What about Renard?". In chapter 2, Andy asked you the question instead. This inconsistency was in the original game. I would have preferred to fix it, but it wouldn't be worth the trouble.
 
-I'm proud of this one: if you sniff Peru before summoning Kit, Andy said something like, "It smells like blood... would be a lie. It smells like perfume." (The wording is less unnatural in Japanese.) The game pauses briefly after printing the ellipsis, so at first the player is led to think Andy really smells blood. I translated this as, "It smells like blood... sweat, and tears have gone into making her fancy perfume." I actually originally wrote "blood... toil, tears, and sweat", echoing the wording of Winston Churchill, but I'm told the other way is more common. It's also shorter and snappier, so I went with it.
+I'm proud of this one: if you sniff Persia before summoning Kit, Andy said something like, "It smells like blood... would be a lie. It smells like perfume." (The wording is less unnatural in Japanese.) The game pauses briefly after printing the ellipsis, so at first the player is led to think Andy really smells blood. I translated this as, "It smells like blood... sweat, and tears have gone into making her fancy perfume." I actually originally wrote "blood... toil, tears, and sweat", echoing the wording of Winston Churchill, but I'm told the other way is more common. It's also shorter and snappier, so I went with it.
 
 There is a pun when sniffing Pokey. Andy says something like, "I smell some kind of drink. He's a turtle, so it must be kōra". "Kōra" can mean either "cola" or "shell", like turtles have.
 

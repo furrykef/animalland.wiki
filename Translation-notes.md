@@ -10,7 +10,7 @@ The Japanese name simply means "Animal Land Murder Case".
 
 I had already settled on the name Animalville for the setting of the story -- more on that in a bit -- so I considered calling the game "The Animalville Horror". I do still like this title much more, but it's not really a horror story, nor was the murder more horrific than your everyday shooting. It also doesn't include the phrase "Animal Land", so people who have heard of the original would have trouble recognizing it.
 
-I also considered names like "The Animal Land Murder Mystery", but "Murder in Animal Land" seems perfect: it has a dramatic punch, yet maintains recognizability. Anyone who knows the name "Animal Land Satsujin Jiken" and what it means will immediately recognize it.
+I also considered names like "The Animal Land Murder Mystery", but "Murder in Animal Land" seems perfect: it has a dramatic punch, yet maintains recognizability. Anyone who knows the name "Animal Land Satsujin Jiken", especially someone who knows what it means, will immediately recognize it.
 
 ## Characters and their names
 Virtually all of the character names are obvious plays on animal names. We translated them accordingly.
@@ -46,8 +46,8 @@ The Japanese version says in English, "This is GRAVE MESSAGE for MSX USER'S by E
 
 I originally wanted to replace this with a full-screen splash screen with translation credits and the translation's homepage URL. But as I was hacking the title screen for a bugfix, I noticed how easy it would be to just put the URL under the copyright notice on the title screen. So I did. I decided the homepage would be sufficient to provide the translation credits, and that meant the splash screen would be largely superfluous. It seemed a good place to identify the translation's version number, though, so that's what I used it for.
 
-## Intro
-The intro was in a region that had a very limited amount of space for text. However, I noticed that the Japanese wording was repetitive. After I cut it down, the translated text fit fine without having to be compressed or relocated.
+## Prologue
+The prologue was in a region that had a very limited amount of space for text. However, I noticed that the Japanese wording was repetitive. After I cut it down, the translated text fit fine without having to be compressed or relocated.
 
 In Japanese, the village isn't mentioned by a proper name; it's called "doubutsu no mura", or "village of animals". It's not a big leap from there to Animalville. But if the village is Animalville, then what is Animal Land? The name Animal Land appears in the script once and only once (in a dialogue with Koala), and the phrase "doubutsu no mura" only appears here. I've decided Animalville is a city and Animal Land is like a state or country.
 
@@ -64,6 +64,8 @@ The menu at the upper right is the main reason why I bothered to program a propo
 Since my main motivation was screen space, I used a font designed to maximize it. (The font is my own custom variant of a font by Tauwasser. I ended up changing it enough that it's hard to recognize as such, though.) Still, a small handful of letters are slightly wider than they could be, because I thought they looked better that way. So long as I could still fit everything in the menus, I didn't mind.
 
 Formatting the text took a lot of thought. At first I decided on an overly complicated solution I was too lazy to code -- it involved making a version of Atlas that would be smart enough to wrap lines, the rationale being it would be useful for future projects as well -- so I ended up sitting on the game for a year and a half. Eventually I picked it back up and used a much simpler solution, which was writing a linewrapping algorithm in ASM. I had a few false starts at it, but I had it complete within a couple of days. Sometimes you should just Keep It Simple, Stupid.
+
+The Japanese version asks the user to press a key using a rather obnoxious "PUSH SPACE KEY !" prompt in English. It gets old fast; imagine playing the whole game with it! I replaced it with a small "press space" prompt that only draws as much attention to itself as necessary.
 
 ## Chapter 1
 Right off the bat, we have a case of culture clash: Andy is smoking a cigar. These days, here in the west, good guys don't smoke. They especially don't smoke in children's media. Censorship is one area where I make an exception to my general rule of doing what an official localization might have done. That said, I decided to avoid profanity, since the game didn't have any -- in fact, Japanese doesn't have any -- and profanity is even more out of place in a kid's game than smoking is. (You'll notice that in the original, uncensored versions of Looney Tunes shorts, characters may smoke, but they'll never say "hell" or "damn".) We'll discuss profanity more later.

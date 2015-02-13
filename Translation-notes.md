@@ -3,7 +3,7 @@ This is merely supplemental information; in no way should this guide be necessar
 ## Translation vs. localization
 Translation is the process of "converting" the Japanese sentences to English sentences. Localization is the process of making them sound natural, as well as figuring out what to do with puns and such. Localization also sometimes involves making other changes. A famous example is EarthBound's localization changing an octopus statue to a pencil statue. For this project, we didn't feel such changes were necessary, so we pretty much only changed text. However, we did localize that text quite a bit.
 
-Our translation had three translators -- Torbjorn Joker, geishaboy, and me (Kef Schecter) -- and while we all localized the text a bit as we went along, I obsessively rewrote much of the game's text until everything sounded just right.
+Our translation had three translators -- Torbjorn Joker, geishaboy, and me (Kef Schecter) -- and while we all localized the text a bit as we went along, I obsessively rewrote much of the game's text until everything sounded just right, so I was the primary localizer. That means if you don't like how something's phrased, I'm the guy to blame.
 
 ## The game's title
 The Japanese name simply means "Animal Land Murder Case".

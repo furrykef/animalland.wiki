@@ -119,6 +119,8 @@ Originally Andy didn't say anything after Nuki offhandedly mentioned sleeping on
 
 Incidentally, the mat is specifically a tatami mat. We decided not to use the word tatami because of that whole thing about localization not breaking suspension of disbelief. That said, it's still a mat either way. I also added another hint: when you check the mat, Andy tells you that it can be opened. I did this because "open" and "mat" aren't two words that normally go together.
 
+When you show the jewels to Kit, he asks where you found them. Then he says, "Huh? Nuki's room?" even though nobody said anything. It might be interpreted as your player's character answering the question, but since this doesn't happen much if at all elsewhere in the game, it seemed bizarre, so I let Andy tell him instead.
+
 ## Chapter 5
 
 ## Chapter 6

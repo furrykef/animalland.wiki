@@ -99,7 +99,7 @@ Still, at this point I feel I should point out why localizers often change these
 
 That said, [it's even more distracting when localizers half-ass it](https://www.youtube.com/watch?v=vWgxH2KG4ts). I can't imagine what they were thinking when they did this. I can only guess they originally intended to edit the images but ran out of time or money after dubbing the dialogue.
 
-At headquarters we run into a menu item naming issue. There are two items whose names I don't like, "check" and "ponder". "Check" can be used either to pull up a quick dossier or to actually check a character you're interrogating. I would prefer that it say "Dossiers" when nobody is present, since that's what it does, but it wouldn't be worth the effort to make the text change depending on the situation.
+At headquarters we run into a menu item naming issue. There are two items whose names I don't like, "check" and "ponder". "Check" can be used either to pull up a quick dossier or to actually check a character you're interrogating. I would prefer that it say "Dossiers" when nobody is present, since that's what it does, but it wouldn't be worth the effort to make the text change depending on the situation. Also, there's at least one occasion where it does more than provide a refresher; checking Nuki's dossier in chapter 4 will allow you to go to his place.
 
 There's a pun involving the weird ヌ symbol here. When Andy asks him what it is, Kit says, "nanika ga nutto dete kita to ka", which could mean "some kind of 'nu' appeared or something" or "something suddenly appeared or something". I think it's a weak pun even in Japanese, to say nothing of how it looks in English.
 

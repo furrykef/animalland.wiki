@@ -115,6 +115,9 @@ When Andy drinks the coffee in the Dragon Cafe, he scalds his tongue, but afterw
 While we're on the topic of swearing, there's a line later in the game where Andy shouts "Damare", Japanese for "Shut up!". Since he was saying this in response to a statement he didn't believe, I really wanted to translate it as "Bullshit!", which seemed to fit the context better than "shut up" and was as forceful. In another work, that's exactly what I'd have done, but it'd have been very out of place in this game.
 
 ## Chapter 4
+Originally Andy didn't say anything after Nuki offhandedly mentioned sleeping on a mat. This message is more significant than it seems; it allows you to search the mat in Nuki's room. This is very frustrating to figure out on your own, so I added a hint: Andy says, "Mat? Hmmm."
+
+Incidentally, the mat is specifically a tatami mat. We decided not to use the word tatami because of that whole thing about localization not breaking suspension of disbelief. That said, it's still a mat either way.
 
 ## Chapter 5
 

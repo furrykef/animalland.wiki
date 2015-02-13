@@ -117,7 +117,7 @@ While we're on the topic of swearing, there's a line later in the game where And
 ## Chapter 4
 Originally Andy didn't say anything after Nuki offhandedly mentioned sleeping on a mat. This message is more significant than it seems; it allows you to search the mat in Nuki's room. This is very frustrating to figure out on your own, so I added a hint: Andy says, "Mat? Hmmm."
 
-Incidentally, the mat is specifically a tatami mat. We decided not to use the word tatami because of that whole thing about localization not breaking suspension of disbelief. That said, it's still a mat either way.
+Incidentally, the mat is specifically a tatami mat. We decided not to use the word tatami because of that whole thing about localization not breaking suspension of disbelief. That said, it's still a mat either way. I also added another hint: when you check the mat, Andy tells you that it can be opened. I did this because "open" and "mat" aren't two words that normally go together.
 
 ## Chapter 5
 

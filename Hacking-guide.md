@@ -4,7 +4,7 @@ The "no" symbol (a circle with a slash through it) appears in the font for chara
 
 The script is a standard Atlas 1.11 script.
 
-Use \ in the script to make a letter bold. \l\i\k\e \t\h\i\s. Not all characters have a bold version, mostly just letters and a few symbols. Use \\ with uppercase letters to use a monospace font, \\L\\I\\K\\E \\T\\H\\I\\S. This is intended for passwords.
+Use \ in the script to make a letter bold, \l\i\k\e \t\h\i\s. Not all characters have a bold version, mostly just letters and a few symbols. Use \\ with uppercase letters to use a monospace font, \\L\\I\\K\\E \\T\\H\\I\\S. This is intended for passwords.
 
 The game's text formatting routine will wrap lines automatically. It will also automatically prompt for a keypress if the text goes past the bottom margin, but the result is often ugly, so I tried my best to make sure this doesn't happen in the script (except in places where it breaks exactly the way I want). I wanted to make it smart enough not to ask for a keypress in the middle of a sentence, but in the end I decided it's not worth the effort. Instead, I took note of passages where this happens and inserted prompts at appropriate places by hand.
 
@@ -26,7 +26,7 @@ Finally, after the four blocks comes the tilemap, uncompressed. Maps for backgro
 
 To rip graphics, use gfxrip.py. Give the offset of the graphic starting at the header. If you give the name of the graphic as "foo", this will result in foo.1.bin, foo.2.bin, foo3.bin, foo.4.bin, foo.log, and foo.map. The first four of these are pattern data; the logfile gives the header for each block as well as other info; and the .map file contains the tilemap. The pattern data files are all uncompressed. To reinsert graphics, the pattern data must first be compressed with gfxcompress.py. If an uncompressed file is called foo.1.bin, we call the recompressed file foo.comp.1.bin.
 
-Editing the title screen is difficult because the code makes some assumptions. In particular, values 00 and 01 are special in region p0, and the values 00, 01, 0B, 0C, 0D, and 79 are special in p1. Altering these will alter the background, not just the logo.
+Editing the title screen is difficult because the code makes some assumptions. In particular, value 01 is special in region p0, and values 01, 0B, 0C, 0D, and 79 are special in p1. Altering these will alter the background, not just the logo. Also note that value 00 is not in the image data for either region.
 
 ## The ASM code
 The game ROM is loaded into $4000-BFFF. The original game used $4000-7FFF for the game's code and data and $8000-BFFF for the script. This $8000-BFFF region could get switched with every chapter. This means each chapter could have up to 16 KB of text. That's more than we needed, so we decided to make it 12 KB, and filled the remaining 4 KB with code and data, since there wasn't enough space for it in the $4000-7FFF region. Since 4 KB is smaller than a bank, we had to duplicate this 4 KB in every bank that could be loaded in that region. Thus, the code that goes in this region is in multibank.asm, because it's assembled once and then included in several different banks using incbin. The multibank.sym file generated in the process is used to allow animalhack.asm to have access to symbols defined in multibank.asm.

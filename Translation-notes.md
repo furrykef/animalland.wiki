@@ -103,8 +103,10 @@ At headquarters we run into a menu item naming issue. There are two items whose 
 
 There's a pun involving the weird ヌ symbol here. When Andy asks him what it is, Kit says, "nanika ga nutto dete kita to ka", which could mean "some kind of 'nu' appeared or something" or "something suddenly appeared or something". I think it's a weak pun even in Japanese, to say nothing of how it looks in English.
 
+Kit and Persia both mention "puff-puff". This is a long-running joke in Dragon Ball and Dragon Quest, the latter of which was also published by Enix. This was tricky to translate because I wanted to preserve the gag for people who have heard of it, without making incomprehensible for people who haven't. The original Japanese used it like a verb, like "I want to puff-puff him", but that definitely wouldn't work. Eventually I settled on "I want to give him some 'puff-puff'!", which I expect would sound enough like some vaguely naughty act.
+
 ## Chapter 3
-In chapter 2, asking a character about Renard brings up a prompt, "What about Renard?". In chapter 2, Andy asked you the question instead. This inconsistency was in the original game. I would have preferred to fix it, but it wouldn't be worth the trouble.
+In chapters 3 and beyond, asking a character about Renard brings up a prompt, "What about Renard?". In chapter 2, Andy asked you the question instead. This inconsistency was in the original game. I would have preferred to fix it, but it wouldn't be worth the trouble.
 
 I'm proud of this one: if you sniff Persia before summoning Kit, Andy said something like, "It smells like blood... would be a lie. It smells like perfume." (The wording is less unnatural in Japanese.) The game pauses briefly after printing the ellipsis, so at first the player is led to think Andy really smells blood. I translated this as, "It smells like blood... sweat, and tears have gone into making her fancy perfume." I actually originally wrote "blood... toil, tears, and sweat", echoing the wording of Winston Churchill, but I'm told the other way is more common. It's also shorter and snappier, so I went with it.
 
@@ -117,6 +119,8 @@ When Andy drinks the coffee in the Dragon Cafe, he scalds his tongue, but afterw
 While we're on the topic of swearing, there's a line later in the game where Andy shouts "Damare", Japanese for "Shut up!". Since he was saying this in response to a statement he didn't believe, I really wanted to translate it as "Bullshit!", which seemed to fit the context better than "shut up" and was as forceful. In another work, that's exactly what I'd have done, but it'd have been very out of place in this game.
 
 ## Chapter 4
+We gave Nuki a speech pattern that seems appropriate for a deadbeat. The character didn't originally have any particular speech pattern -- nor does really anyone aside from Andy. This is purely for the sake of giving the dialogue some much-needed variety.
+
 Originally Andy didn't say anything after Nuki offhandedly mentioned sleeping on a mat. This message is more significant than it seems; it allows you to search the mat in Nuki's room. This is very frustrating to figure out on your own, so I added a hint: Andy says, "Mat? Hmmm."
 
 Incidentally, the mat is specifically a tatami mat. We decided not to use the word tatami because of that whole thing about localization not breaking suspension of disbelief. That said, it's still a mat either way. I also added another hint: when you check the mat, Andy tells you that it can be opened. I did this because "open" and "mat" aren't two words that normally go together.

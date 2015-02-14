@@ -119,7 +119,7 @@ When Andy drinks the coffee in the Dragon Cafe, he scalds his tongue, but afterw
 While we're on the topic of swearing, there's a line later in the game where Andy shouts "Damare", Japanese for "Shut up!". Since he was saying this in response to a statement he didn't believe, I really wanted to translate it as "Bullshit!", which seemed to fit the context better than "shut up" and was as forceful. In another work, that's exactly what I'd have done, but it'd have been very out of place in this game.
 
 ## Chapter 4
-We gave Nuki a speech pattern that seems appropriate for a deadbeat. The character didn't originally have any particular speech pattern -- nor does really anyone aside from Andy. This is purely for the sake of giving the dialogue some much-needed variety.
+We gave Nuki a speech pattern that seems appropriate for a deadbeat. The character didn't originally have any particular speech pattern -- nor does really anyone aside from Andy. This is mainly for the sake of giving the dialogue some much-needed variety. It also makes him sound suspicious -- criminals often stereotypically talk this way. This plays into Andy's suspicion that he's the culprit.
 
 Originally Andy didn't say anything after Nuki offhandedly mentioned sleeping on a mat. This message is more significant than it seems; it allows you to search the mat in Nuki's room. This is very frustrating to figure out on your own, so I added a hint: Andy says, "Mat? Hmmm."
 

@@ -5,7 +5,7 @@ Translation is the process of "converting" the Japanese sentences to English sen
 
 Our translation had three translators -- Torbjorn Joker, geishaboy, and me (Kef Schecter) -- and while we all localized the text a bit as we went along, I obsessively rewrote much of the game's text until everything sounded just right, so I was the primary localizer. That means if you don't like how something's phrased, I'm the guy to blame.
 
-We also worked on different chapters. I did the prologue and most of the first two chapters myself, Torbjorn did most of chapters 3 and 4, and the rest was a mix of all three of us. I had to put a lot of work into making sure it sounded like it was all written by one guy. It wouldn't do for Andy to be talking like Watchmen's Rorschach in one chapter and like an orator in another.
+We also worked on different chapters. Torbjorn did most of chapters 3 and 4 and some of 6, chapter 5 was mostly a mix of Torbjorn and geishaboy, and I did most of the rest. I had to put a lot of work into making sure it sounded like it was all written by one guy. It wouldn't do for Andy to be talking like Watchmen's Rorschach in one chapter and like Charles Dickens in another.
 
 ## The game's title
 The Japanese name simply means "Animal Land Murder Case".

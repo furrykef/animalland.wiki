@@ -1,7 +1,7 @@
 This is merely supplemental information; in no way should this guide be necessary to complete the game. Therefore, **spoilers ahoy throughout!**
 
 ## Translation vs. localization
-Translation is the process of "converting" the Japanese sentences to English sentences. Localization is the process of making them sound natural, as well as figuring out what to do with puns and such. Localization also sometimes involves making other changes. A famous example is EarthBound's localization changing an octopus statue to a pencil statue. For this project, we didn't feel such changes were necessary, so we pretty much only changed text. However, we did localize that text quite a bit.
+Translation is the process of "converting" the Japanese sentences to English sentences. Localization is the process of making them sound natural, as well as figuring out what to do with puns and such. Localization also sometimes involves making other changes. A famous example is EarthBound's localization changing an octopus statue to a pencil statue. For this project, we pretty much only changed text. However, we did localize that text quite a bit.
 
 Our translation had three translators -- Torbjorn Joker, geishaboy, and me (Kef Schecter) -- and while we all localized the text a bit as we went along, I obsessively rewrote much of the game's text until everything sounded just right, so I was the primary localizer. That means if you don't like how something's phrased, I'm the guy to blame.
 
@@ -73,12 +73,16 @@ Formatting the text took a lot of thought. At first I decided on an overly compl
 
 The Japanese version asks the user to press a key using a rather obnoxious "PUSH SPACE KEY !" prompt in English. It gets old fast; imagine playing the whole game with it! I replaced it with a small "press space" prompt that only draws as much attention to itself as necessary.
 
+One thing that occurs throughout the game is other characters are referred to as "animals". That is, they'd say things like, "I saw an animal run through here" instead of "I saw a guy run through here". Maybe this sounded fine in Japanese, but to me it sounds odd -- it sounds like maybe they mean a "real" animal, one that walks on four legs, instead of the "funny" animals in the game. So we usually translated it as "person", "guy", or whatever fit, since the distinction between "animal" and "person" is not important in this game. On the couple of occasions where the text refers to "people" as in "humans", we just called them "humans".
+
 ## Chapter 1
-Right off the bat, we have a case of culture clash: Andy is smoking a cigar. These days, here in the west, good guys don't smoke. They especially don't smoke in children's media. Censorship is one area where I make an exception to my general rule of doing what an official localization might have done. That said, I decided to avoid profanity, since the game didn't have any -- in fact, Japanese doesn't have any -- and profanity is even more out of place in a kid's game than smoking is. (You'll notice that in the original, uncensored versions of Looney Tunes shorts, characters may smoke, but they'll never say "hell" or "damn".) We'll discuss profanity more later.
+Right off the bat, we have a case of culture clash: Andy is smoking a cigar. These days, here in the west, good guys don't smoke. They especially don't smoke in children's media. Censorship is one area where I make an exception to my general rule of doing what an official localization might have done. That said, I decided to avoid profanity, since the game didn't have any -- in fact, Japanese doesn't have any -- and, historically, at least, profanity is even more out of place in a kid's game than smoking is. (You'll notice that in the original, uncensored versions of Looney Tunes shorts, characters may smoke, but they'll never say "hell" or "damn".) We'll discuss profanity more later.
 
 When you look at the chair in the study, Andy just says, "Rather big chair." A more literal translation would be, "It's a rather big chair, boss." It's a tiny difference, but this sort of trimming down is done throughout the script. Why? Well, first it was because I was concerned about ROM space and screen space. Both of these ceased to be concerns after I'd already translated the first two chapters, because I'd expanded the ROM to get more ROM space and implemented a proportional font to get more screen space. A concern that did remain, though, is Andy talks _a lot_, and using fewer words meant less typing. I'd also developed a mental image of Andy as a gruff detective, the kind who usually doesn't use more words than necessary to get his point across. So it was also a way to give him more personality. Yes, it's an arbitrary change in personality, but a literal translation wouldn't have done his original personality justice either.
 
 I should mention I had to resist the temptation to make him talk like Sam from Sam & Max. Yes, they're both canine detectives, and I like Sam & Max, but let's keep 'em separate.
+
+One of the first things the player is likely to do is "look" at the floor. In Japanese, this produced a rather unhelpful message: "Nothing has fallen in the area I looked. Of course, Oidon's job is more nose than eyes." I found two faults with this: one is that it seems to suggest using the "sniff" command, which is not the correct action. The other is that it doesn't have any hints as to what _is_ the correct action, which is the "check" command. So I instead had Andy suggest that maybe you and he should **check** it out in more detail, using the bold font to hint at "check" being a command.
 
 Early on, Andy finds a scrap of paper with a symbol that looks like a badly written katakana ヌ ("nu"). This is the first letter of Nuki, a character later in the game. Hence I translated this as a badly written letter "N". When Andy observes he cannot read anything past this weird ヌ, he says, "too bad... uu, wan wan!" "Uu" is clearly some noise of dismay or frustration, and "wan wan" is the Japanese equivalent of "bow wow". I thought "bow wow" sounded a little too silly and too random, so I used "grrowf!", which still expresses frustration, sounds dog-like, and isn't too silly. Andy never goes "wan wan" again in the entire game.
 
@@ -102,6 +106,8 @@ Still, at this point I feel I should point out why localizers often change these
 That said, [it's even more distracting when localizers half-ass it](https://www.youtube.com/watch?v=vWgxH2KG4ts). I can't imagine what they were thinking when they did this. I can only guess they originally intended to edit the images but ran out of time or money after dubbing the dialogue.
 
 At headquarters we run into a menu item naming issue. There are two items whose names I don't like, "check" and "ponder". "Check" can be used either to pull up a quick dossier or to actually check a character you're interrogating. I would prefer that it say "Dossiers" when nobody is present, since that's what it does, but it wouldn't be worth the effort to make the text change depending on the situation. Also, there's at least one occasion where it does more than provide a refresher; checking Nuki's dossier in chapter 4 will allow you to go to his place.
+
+Kit and Red both give the same response, word for word, if Andy asks for an alibi before establishing the time of death with the News command. I decided this seemed a little strange, so I had Kit's response be a rather literal translation and gave Red a much looser one. This sort of thing happens a couple of other times in the game.
 
 There's a pun involving the weird ヌ symbol here. When Andy asks him what it is, Kit says, "nanika ga nutto dete kita to ka", which could mean "some kind of 'nu' appeared or something" or "something suddenly appeared or something". I think it's a weak pun even in Japanese, to say nothing of how it looks in English.
 
@@ -130,8 +136,18 @@ Incidentally, the mat is specifically a tatami mat. We decided not to use the wo
 When you show the jewels to Kit, he asks where you found them. Then he says, "Huh? Nuki's room?" even though nobody said anything. It might be interpreted as your player's character answering the question, but since this doesn't happen much if at all elsewhere in the game, it seemed bizarre, so I let Andy tell him instead.
 
 ## Chapter 5
+There's actually not much that's interesting in this chapter. Sorry!
 
 ## Chapter 6
+Holy genre shift, Batman!
+
+There's a word that describes a simple concept but is a little tricky to translate: "ashimoto". It basically means "at your feet" -- the area you're standing on. This appears in the "look" command throughout the chapter. I first translated this as "ground", but there are times where a different word is also translated as "ground", so instead I used "down".
+
+This chapter is home to the most tortured pun in the game, and the only one that absolutely had to be translated in some fashion. There is a stone with an inscription that does not quite make sense. Elsewhere, you find a reference to a "kokeshi stone" or "kokeshi rock". Naturally, the player is meant to imagine a stone statue of a kokeshi doll. But, in fact, it turns out that this refers to the stone with the inscription: if you erase ("keshi") the letter こ ("ko") from the inscription, the inscription make sense. "Ko keshi", get it?
+
+It's remarkable just how badly this translates into English. It depends on both knowing what a kokeshi doll is and knowing that "keshi" means "erasing". We _could_ have carefully set it up so the player learns about kokeshi dolls and the Japanese word "keshi" sometime before the pun comes into play, but it'd be very contrived and eliminate all the humor. The best I managed to come up with was changing it to a play on "Ragnarok" and "rag in a rock".
+
+Incidentally, Mother 2 (the Japanese version of EarthBound) had a similar gag. There's a statue in the game in the shape of a kokeshi doll, and you need to get rid of it. The item you use to do so is called the "kokeshi keshi", which means "kokeshi eraser". The localization preserved the wordplay by changing it to a statue of a rubber eraser, so the item becomes the "eraser eraser". It also added to it by having an earlier obstacle in the game become a pencil statue (originally an octopus statue, which had no wordplay involved) and the item used to remove it become the "pencil eraser".
 
 ## Chapter 7
 

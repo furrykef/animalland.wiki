@@ -143,6 +143,8 @@ Holy genre shift, Batman!
 
 The name of this forest is Mayoi no Mori. This is a very common name for forest mazes. The Lost Woods from the Legend of Zelda has this name, as does the Forest of Illusion from Super Mario World, and probably a million other forests in games. The idea is it's a forest one can easily get lost in, so it's not the woods themselves that are lost; it's the Get-Lost Woods. But that's a dumb-sounding name, so I just went with Lost Woods like everybody else does. It helps that the name fits nicely on menus.
 
+The game produces messages when you let it idle in this chapter. After a couple of minutes, Andy tells you to use the arrow keys to move. If you let it idle longer still, he'll ask if you've fallen asleep. I probably wouldn't have found this I didn't have the game's script, especially since I had my emulator configured to pause the machine when it doesn't have focus.
+
 There's a word that describes a simple concept but is a little tricky to translate: "ashimoto". It basically means "at your feet" -- the area you're standing on. This appears in the "look" command throughout the chapter. I first translated this as "ground", but there are times where a different word is also translated as "ground", so instead I used "down". I could have used "at feet", but I didn't want the player to think the command looked at your actual feet, rather than the area around them.
 
 There's a bug in the game where you can use the ball on the tree even after taking the magazine, and it will seem to knock the magazine down again. No new magazine appears, though. I'd prefer to fix this, but it'd be a lot of effort, and many players would probably never come across the bug.

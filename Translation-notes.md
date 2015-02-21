@@ -141,9 +141,20 @@ There's actually not much that's interesting in this chapter. Sorry!
 ## Chapter 6
 Holy genre shift, Batman!
 
-There's a word that describes a simple concept but is a little tricky to translate: "ashimoto". It basically means "at your feet" -- the area you're standing on. This appears in the "look" command throughout the chapter. I first translated this as "ground", but there are times where a different word is also translated as "ground", so instead I used "down".
+The name of this forest is Mayoi no Mori. This is a very common name for forest mazes. The Lost Woods from the Legend of Zelda has this name, as does the Forest of Illusion from Super Mario World, and probably a million other forests in games. The idea is it's a forest one can easily get lost in, so it's not the woods themselves that are lost; it's the Get-Lost Woods. But that's a dumb-sounding name, so I just went with Lost Woods like everybody else does. It helps that the name fits nicely on menus.
 
-This chapter is home to the most tortured pun in the game, and the only one that absolutely had to be translated in some fashion. There is a stone with an inscription that does not quite make sense. Elsewhere, you find a reference to a "kokeshi stone" or "kokeshi rock". Naturally, the player is meant to imagine a stone statue of a kokeshi doll. But, in fact, it turns out that this refers to the stone with the inscription: if you erase ("keshi") the letter こ ("ko") from the inscription, the inscription make sense. "Ko keshi", get it?
+There's a word that describes a simple concept but is a little tricky to translate: "ashimoto". It basically means "at your feet" -- the area you're standing on. This appears in the "look" command throughout the chapter. I first translated this as "ground", but there are times where a different word is also translated as "ground", so instead I used "down". I could have used "at feet", but I didn't want the player to think the command looked at your actual feet, rather than the area around them.
+
+There's a bug in the game where you can use the ball on the tree even after taking the magazine, and it will seem to knock the magazine down again. No new magazine appears, though. I'd prefer to fix this, but it'd be a lot of effort, and many players would probably never come across the bug.
+
+After you get the clean ball, and therefore you have two balls, the inventory still says "Ball", as though you only have one. This isn't a bug, exactly. The Japanese language doesn't use plurals, so it's the same menu item whether you have one or two. Unless we wanted to hack the code, we had three choices:
+* Ball: Live with the fact it will sometimes be wrongly singular.
+* Balls: An awkward choice, because the player doesn't know at first that there's a second ball.
+* Ball(s): Not only does this have the same problem as "Balls", it looks awkward.
+
+As with the magazine, you can toss the ball into the lake again and she will again ask which ball you dropped, but you don't actually get a new ball for doing so.
+
+This chapter is home to the most tortured pun in the game, and the only one that had any bearing on the story or gameplay, which meant we _had_ to deal with it. There is a stone with an inscription that does not quite make sense. Elsewhere, you find a reference to a "kokeshi stone" or "kokeshi rock". Naturally, the player is meant to imagine a stone statue of a kokeshi doll. But, in fact, it turns out that this refers to the stone with the inscription: if you erase ("keshi") the letter こ ("ko") from the inscription, the inscription make sense. "Ko keshi", get it?
 
 It's remarkable just how badly this translates into English. It depends on both knowing what a kokeshi doll is and knowing that "keshi" means "erasing". We _could_ have carefully set it up so the player learns about kokeshi dolls and the Japanese word "keshi" sometime before the pun comes into play, but it'd be very contrived and eliminate all the humor. The best I managed to come up with was changing it to a play on "Ragnarok" and "rag in a rock".
 

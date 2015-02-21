@@ -154,6 +154,8 @@ After you get the clean ball, and therefore you have two balls, the inventory st
 * Balls: An awkward choice, because the player doesn't know at first that there's a second ball.
 * Ball(s): Not only does this have the same problem as "Balls", it looks awkward.
 
+The whole thing is especially weird since I can't find a use for the clean ball. If there isn't one, this whole snafu happens for nothing! Oh well.
+
 As with the magazine, you can toss the ball into the lake again and she will again ask which ball you dropped, but you don't actually get a new ball for doing so.
 
 This chapter is home to the most tortured pun in the game, and the only one that had any bearing on the story or gameplay, which meant we _had_ to deal with it. There is a stone with an inscription that does not quite make sense. Elsewhere, a mole tells you to find the "kokeshi stone" or "kokeshi rock". Naturally, the player is meant to imagine a stone statue of a kokeshi doll, or something like that. But, in fact, it turns out that this refers to the stone with the inscription: if you erase ("keshi") the letter こ ("ko") from the inscription, the inscription make sense. "Ko keshi", get it?
@@ -165,6 +167,8 @@ The next thing I thought of was a "nosy stone" / "no Z stone". But I needed to p
 I wanted to add a hint the original game didn't have: if you "use" the inscription at the wrong time, Andy would give you a hint by mentioning the Noel Stone. "Noel" to "No L" is quite a leap even with the hint, probably more than "kokeshi" and "ko-keshi" was in the original. I would have added this hint, but there's a problem: you might find the inscription before you find the mole who tells you about the Noel Stone. I also felt the puzzle was still too hard. I solved both problems by having the Noel Stone tell you it's the Noel Stone; the kokeshi stone originally had only the "diamond rock is mirage" message and nothing else. You had no way of identifying it as the kokeshi stone, or even that there _is_ a kokeshi stone, other than the mole's hint to look for one. This does render the mole's hint superfluous, but I felt that's a small sacrifice considering it may save the player a lot of frustration.
 
 Incidentally, Mother 2 (the Japanese version of EarthBound) had a similar gag. There's a statue in the game in the shape of a kokeshi doll, and you need to get rid of it. The item you use to do so is called the "kokeshi keshi", which means "kokeshi eraser". The localization preserved the wordplay by changing it to a statue of a rubber eraser, so the item becomes the "eraser eraser". It also added to it by having an earlier obstacle in the game become a pencil statue (originally an octopus statue, which had no wordplay involved) and the item used to remove it become the "pencil eraser".
+
+It's not terribly clear what to do with the axe. I added a hint: if you try chopping down the wrong tree, Andy will suggest finding a constructive use for it. This hints at using it to chop down the right tree and "construct" a bridge.
 
 ## Chapter 7
 

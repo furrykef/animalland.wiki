@@ -171,5 +171,6 @@ Incidentally, Mother 2 (the Japanese version of EarthBound) had a similar gag. T
 It's not terribly clear what to do with the axe. I added a hint: if you try chopping down the wrong tree, Andy will suggest finding a constructive use for it. This hints at using it to chop down the right tree and "construct" a bridge.
 
 ## Chapter 7
+Lun-Lun's Japanese name was ルンルン (Runrun). We translated it the same way as Ling-Ling's: checking the Japanese name to see if there was a real panda by that name, and seeing what it's called in English. I certainly hoped it wouldn't be Lung-Lung, because a panda whose name brings internal organs to mind just wouldn't do. But it came back Lun-Lun, so all's well. Incidentally, the Lun-Lun I found was born a full ten years after this game was released, but all that matters is Lun-Lun is a good name for a panda.
 
 ## Ending

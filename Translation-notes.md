@@ -147,7 +147,7 @@ Holy genre shift, Batman!
 
 The name of this forest is Mayoi no Mori. This is a very common name for forest mazes. The Lost Woods from the Legend of Zelda has this name, as does the Forest of Illusion from Super Mario World, and probably a million other forests in games. The idea is it's a forest one can easily get lost in, so it's not the woods themselves that are lost; it's the Get-Lost Woods. But that's a dumb-sounding name, so I just went with Lost Woods like everybody else does. It helps that the name fits nicely on menus.
 
-The game produces messages when you let it idle in this chapter. After a couple of minutes, Andy tells you to use the arrow keys to move. If you let it idle longer still, he'll ask if you've fallen asleep. I probably wouldn't have found this I didn't have the game's script, especially since I had my emulator configured to pause the machine when it doesn't have focus.
+The game produces messages when you let it idle in this chapter. After a couple of minutes, Andy tells you to use the arrow keys to move. If you let it idle longer still, he'll ask if you've fallen asleep. I probably wouldn't have found this I didn't have the game's script, especially since I had my emulator configured to pause the emulated MSX when I'm using other apps.
 
 There's a word that describes a simple concept but is a little tricky to translate: "ashimoto". It basically means "at your feet" -- the area you're standing on. This appears in the "look" command throughout the chapter. I translated this as "ground", but it's not 100% clear that it means the ground underneath your feet, as opposed to something in front of you. I also considered "down", but "check down" doesn't sound right.
 

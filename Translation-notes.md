@@ -153,6 +153,10 @@ There's a word that describes a simple concept but is a little tricky to transla
 
 There's a bug in the game where you can use the ball on the tree even after taking the magazine, and it will seem to knock the magazine down again. No new magazine appears, though. I'd prefer to fix this, but it'd be a lot of effort, and many players would probably never come across the bug.
 
+By sheer coincidence, I happened upon Aesop's fable of The Honest Woodman just as I was finishing up this game's translation. In the fable, a man drops an ordinary axe into a river and the god Hermes (or Mercury, his Roman equivalent) dived into the water and retrieved a golden axe, asking if it was his. The man said no, so Hermes dived again and produced a silver axe. The man again denied it was his own axe. Finally, Hermes found the man's axe, which the man said was his, and he got to keep all three axes. Another guy heard of this and tried to do this on purpose, but he claimed the golden axe was his own, and Hermes, knowing it was a lie, refused to let him have either his own axe or the golden one.
+
+Seems a bit strange that the game used the ball rather than the axe to tell its variant of this story. I would think nothing of it except an axe does appear in the chapter.
+
 After you get the clean ball, and therefore you have two balls, the inventory still says "Ball", as though you only have one. This isn't a bug, exactly. The Japanese language doesn't use plurals, so it's the same menu item whether you have one or two. Unless we wanted to hack the code, we had three choices:
 * Ball: Live with the fact it will sometimes be wrongly singular.
 * Balls: An awkward choice, because the player doesn't know at first that there's a second ball.

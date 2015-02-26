@@ -2,11 +2,14 @@ The font is a 1bpp raw file named vwf.bin. It can be edited in tools such as Til
 
 The "no" symbol (a circle with a slash through it) appears in the font for characters that correspond to control codes; it's useless to put anything there except as an easter egg. (It's possible we didn't find all of 'em, so always check to see if your special character will display.) The character $10 in the charset ($90 in the game script) is also a control code for menus, though it's blank, because it also gets displayed (as a space).
 
-The script is a standard Atlas 1.11 script.
-
-Use \ in the script to make a letter bold, \l\i\k\e \t\h\i\s. Not all characters have a bold version, mostly just letters and a few symbols. Use \\ with uppercase letters to use a monospace font, \\L\\I\\K\\E \\T\\H\\I\\S. This is intended for passwords.
+Use `\` in the script to make a letter bold, `\l\i\k\e \t\h\i\s`. Not all characters have a bold version, mostly just letters and a few symbols. Use `\\` with uppercase letters to use a monospace font, `\\L\\I\\K\\E \\T\\H\\I\\S`. This is intended for passwords.
 
 The game's text formatting routine will wrap lines automatically. It will also automatically prompt for a keypress if the text goes past the bottom margin, but the result is often ugly, so I tried my best to make sure this doesn't happen in the script (except in places where it breaks exactly the way I want). I wanted to make it smart enough not to ask for a keypress in the middle of a sentence, but in the end I decided it's not worth the effort. Instead, I took note of passages where this happens and inserted prompts at appropriate places by hand.
+
+## Script
+The script is a standard Atlas 1.11 script.
+
+Menu items have to be line-wrapped by hand using the `<mnl>` code. `<mnl>` stands for "menu newline". This code can also be used inside the main script as a non-breaking space, equivalent to the HTML code `&amp;nbsp;`.
 
 ## Graphics
 Background images are stored in an RLE format as follows.

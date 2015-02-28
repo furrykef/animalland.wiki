@@ -11,7 +11,7 @@ The script is a standard Atlas 1.11 script.
 
 Both the menu commands and especially the main script have a lot of dummied-out entries, usually consisting of one byte and then the `<end>` code. (Sometimes the Japanese text will look like more than one letter, but it's really a one-byte dictionary code that prints more than one letter. These usually look like まぜんぜ。 and similar.) These must be left in, because, if you delete them, the game will not be able to count text blocks correctly and you will have your text blocks all mixed up. The byte before the `<end>` does not matter, so long as there is at least one byte there.
 
-Menu commands have to be line-wrapped by hand using the `<mnl>` code. `<mnl>` stands for "menu newline". This code can also be used inside the main script as a non-breaking space, equivalent to the HTML code `&amp;nbsp;`.
+Menu commands have to be line-wrapped by hand using the `<mnl>` code. `<mnl>` stands for "menu newline". This code can also be used inside the main script as a non-breaking space, equivalent to the HTML code `&nbsp;`.
 
 It's worth noting that the text is encoded in an odd fashion. This was probably done to keep people from reading the game's text in a hex editor. The game adds $80 to each character in the script before displaying it. Some routines in the ASM code expect a character to be in "script encoding" (having $80 added) and others in "screen encoding" (no $80 added).
 

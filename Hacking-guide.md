@@ -7,9 +7,9 @@ Use `\` in the script to make a letter bold, `\l\i\k\e \t\h\i\s`. Not all charac
 The game's text formatting routine will wrap lines automatically. It will also automatically prompt for a keypress if the text goes past the bottom margin, but the result is often ugly, so I tried my best to make sure this doesn't happen in the script (except in places where it breaks exactly the way I want). I wanted to make it smart enough not to ask for a keypress in the middle of a sentence, but in the end I decided it's not worth the effort. Instead, I took note of passages where this happens and inserted prompts at appropriate places by hand.
 
 ## Script
-The script is a standard Atlas 1.11 script.
+The script is a standard Atlas 1.11 script using UTF-8.
 
-Both the menu commands and especially the main script have a lot of dummied-out entries, usually consisting of one byte and then the `<end>` code. (Sometimes the Japanese text will look like more than one letter, but it's really a one-byte dictionary code that prints more than one letter. These usually look like まぜんぜ。 and similar.) These must be left in, because, if you delete them, the game will not be able to count text blocks correctly and you will have your text blocks all mixed up. The byte before the `<end>` does not matter, so long as there is at least one byte there.
+Both the menu commands and especially the main script have a lot of dummied-out entries, usually consisting of one byte and then the `<end>` code. (Sometimes the Japanese text will look like more than one letter, but it's really a one-byte dictionary code that prints more than one letter. The most common of these is probably せんぜ。) These must be left in, because, if you delete them, the game will not be able to count text blocks correctly and you will have your text blocks all mixed up. The byte before the `<end>` does not matter, so long as there is at least one byte there.
 
 Menu commands have to be line-wrapped by hand using the `<mnl>` code. `<mnl>` stands for "menu newline". This code can also be used inside the main script as a non-breaking space, equivalent to the HTML code `&nbsp;`.
 

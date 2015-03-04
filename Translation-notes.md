@@ -46,14 +46,23 @@ Nuki: Another name straight from the original game. He's a tanuki. No mystery he
 Vixen: Originally Tsuneko. The name is a bit misleading because _neko_ means "cat", but make no mistake, she's a fox; the proper way to read it is "tsune" (from _kitsune_, "fox") plus the feminine suffix _-ko_. A vixen is a female fox, and also the name of one of Santa Claus's reindeer, so it has some precedence as name.
 
 ## Splash screen
-The Japanese version says in English, "This is GRAVE MESSAGE for MSX USER'S by ENIX." Yep, they had a superfluous apostrophe. What's really bizarre is the name "Grave Message" is never used anywhere else inside or outside the game. Why does the game say this? Hell, why does this screen exist at all? The game's title and publisher are already given on the title screen.
+The Japanese version says in English, "This is GRAVE MESSAGE for MSX USER'S by ENIX." The unnecessary apostrophe was theirs. What's really bizarre is the name "Grave Message" is never used anywhere else inside or outside the game. Why does the game say this? Hell, why does this screen exist at all? The game's title and publisher are already given on the title screen. The name Grave Message also doesn't relate to the story until the very end of the game.
 
 I originally wanted to replace this with a full-screen splash screen with translation credits and the translation's homepage URL. But as I was hacking the title screen for a bugfix, I noticed how easy it would be to just put the URL under the copyright notice on the title screen. So I did. I decided the homepage would be sufficient to provide the translation credits, and that meant the splash screen would be largely superfluous. It seemed a good place to identify the translation's version number, though, so that's what I used it for.
 
 ## Prologue
-The prologue was in a region that had a very limited amount of space for text. However, I noticed that the Japanese wording was repetitive. After I cut it down, the translated text fit fine without having to be compressed or relocated.
+The prologue was in a region that had a very limited amount of space for text. However, I noticed that the Japanese wording had a lot of redundancy. After I cut it down, the translated text fit fine without having to be compressed or relocated.
+
+The prologue serves two purposes: to set the game's mood and to establish the basic facts of the case. So I worried much more about those two things than about producing an exact translation of the text.
 
 In Japanese, the village isn't mentioned by a proper name; it's called "doubutsu no mura", or "village of animals". It's not a big leap from there to Animalville. But if the village is Animalville, then what is Animal Land? The name Animal Land appears in the script once and only once (in a dialogue with Koala), and the phrase "doubutsu no mura" only appears here. I've decided Animalville is a city and Animal Land is like a state or country.
+
+## Title screen
+This was a little troublesome. The Japanese title has the word "murder" at the bottom, while the English title has it at the top. This means the Japanese has the bottom half written in blood, while the English version has the top half in blood. The problem is, the background was originally colored with the Japanese ordering in mind. So I had to change the background a bit as well.
+
+There was also the issue of making the actual logo. I asked around and tepples volunteered. However, at that point I started to realize I didn't like the idea of somebody spending their valuable time making a logo for me, only for me to possibly reject the result. (I'm quite picky.) And, indeed, tepples made one for me anyway and I didn't use it. I dragged my feet on it for a couple of weeks, but I eventually made my own.
+
+The words "Start" and "Continue" were left-aligned in the Japanese version. I didn't like how it looked, so I centered 'em.
 
 ## Password screen
 There were some simplifications here, since the text had to fit in a certain amount of space and I didn't want to bother with relocating it. For instance, the English version has Andy ask, "What's the file's name?", but a more accurate translation would be, "What was the file's name again, boss?". It's not really a big loss, and we often made similar edits throughout the main script even when there were no such space concerns anyway.
@@ -183,4 +192,21 @@ It's not terribly clear what to do with the axe. I added a hint: if you try chop
 ## Chapter 7
 Lun-Lun's Japanese name was ルンルン (Runrun). We translated it the same way as Ling-Ling's: checking the Japanese name to see if there was a real panda by that name, and seeing what it's called in English. I certainly hoped it wouldn't be Lung-Lung, because a panda whose name brings internal organs to mind just wouldn't do. But it came back Lun-Lun, so all's well. Incidentally, the Lun-Lun I found was born a full ten years after this game was released, but all that matters is Lun-Lun is a good name for a panda.
 
+The message found in Renard's stomach finally reveals the nature of the weird ヌ or 又-like character on the scrap of paper way back at the beginning of the game. It was actually the left half of 双, a kanji that means "twins"! This of course really cannot be translated. We needed the English version to look like a letter N for "Nuki", since that's how you learn about Nuki in the first place. (We could have changed Nuki's name, but what letter would it start with, and how would it help?) So what do I do about the revelation on the message?
+
+The best I could come up with was the N was really part of an M. It's not nearly as neat as ヌ turning out to be part of 双, but, well, nothing could be. There's also the fact that the symbol 双 itself would help identify the killer, whereas the letter "M" would not, and that, in the Japanese version, you'd probably need both parts of the message to make sense of it. All in all, I'm really not happy with how I had to fudge this.
+
 ## Ending
+Andy's dialogue at the beginning is a little different because, while the Japanese wording could be translated directly to English, it would be horribly awkward:
+
+> **Andy:** Red, I have bad news. Ling-Ling, who used you and carried out her revenge, had a change of heart and--<br>
+> **Red:** No! You don't understand anything!
+
+The "who used you and carried out her revenge" seems awkwardly shoehorned in, doesn't it? In Japanese, it's possible to add this in without disrupting the flow of the sentence. But in English, it's just awkward. But I can't just cut it out of the sentence because it's what prompts Red to explain what really happened. I decided to completely rewrite the start of the conversation to build up to the line "she was using you". This is the most substantial change of dialogue in the script. I didn't want to make such a big change, but I really could not figure out a way to make it work otherwise. This is also a very critical moment, one where it's very important to get the mood right.
+
+The "SET US FREE" sign was originally in Japanese, so this is another case where I had to edit the game's graphics.
+
+The "We want peace!" chant had to fit in an exact number of letters due to the way it's spelled out letter by letter at the end. Otherwise I might have chosen "Bring us peace!" or "We demand peace!". But they're not substantially different in meaning. I actually cheated a bit: the spaces before and after "want" aren't counted as letters, so when it prints the "e" in "We", it prints the space after it at the same time, and again for the "t" in "want". This little trick let me have two more letters than I'd have had otherwise. I could have similarly bundled the exclamation point together with the last "e" if I wanted one more letter.
+
+## Credits
+The credits are unchanged from the original game. It was tempting to add translation credits, but they're already in the documentation, and I doubt many people would want to sit through the credits anyway.

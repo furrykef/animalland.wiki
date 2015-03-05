@@ -197,13 +197,6 @@ The message found in Renard's stomach finally reveals the nature of the weird �
 The best I could come up with was the N was really part of an M. It's not nearly as neat as ヌ turning out to be part of 双, but, well, nothing could be. There's also the fact that the symbol 双 itself would help identify the killer, whereas the letter "M" would not, and that, in the Japanese version, you'd probably need both parts of the message to make sense of it. All in all, I'm really not happy with how I had to fudge this.
 
 ## Ending
-Andy's dialogue at the beginning is a little different because, while the Japanese wording could be translated directly to English, it would be horribly awkward:
-
-> **Andy:** Red, I have bad news. Ling-Ling, who used you and carried out her revenge, had a change of heart and--<br>
-> **Red:** No! You don't understand anything!
-
-The "who used you and carried out her revenge" seems awkwardly shoehorned in, doesn't it? In Japanese, it's possible to add this in without disrupting the flow of the sentence. But in English, it's just awkward. But I can't just cut it out of the sentence because it's what prompts Red to explain what really happened. I decided to completely rewrite the start of the conversation to build up to the line "she was using you". This is the most substantial change of dialogue in the script. I didn't want to make such a big change, but I really could not figure out a way to make it work otherwise. This is also a very critical moment, one where it's very important to get the mood right.
-
 The "SET US FREE" sign was originally in Japanese, so this is another case where I had to edit the game's graphics.
 
 The "We want peace!" chant had to fit in an exact number of letters due to the way it's spelled out letter by letter at the end. Otherwise I might have chosen "Bring us peace!" or "We demand peace!". But they're not substantially different in meaning. I actually cheated a bit: the spaces before and after "want" aren't counted as letters, so when it prints the "e" in "We", it prints the space after it at the same time, and again for the "t" in "want". This little trick let me have two more letters than I'd have had otherwise. I could have similarly bundled the exclamation point together with the last "e" if I wanted one more letter.

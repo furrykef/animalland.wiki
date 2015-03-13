@@ -58,28 +58,29 @@ The prologue serves two purposes: to set the game's mood and to establish the ba
 In Japanese, the village isn't mentioned by a proper name; it's called "doubutsu no mura", or "village of animals". It's not a big leap from there to Animalville. But if the village is Animalville, then what is Animal Land? The name Animal Land appears in the script once and only once (in a dialogue with Koala), and the phrase "doubutsu no mura" only appears here. I've decided Animalville is a city and Animal Land is like a state or country.
 
 Here is a fairly literal translation of the prologue text:
-ある日、わたしのところに　さつじんじけんが　とびこんできた。
+
+ある日、わたしのところに　さつじんじけんが　とびこんできた。<br>
 One day, I wound up with a murder case. (Or, for a really literal translation: "A certain day, a murder case jumped at me.")
 
-そのじけんが　おこった　ばしょは、ある　やまにある　しずかで　へいわな　どうぶつのむらだった。
+そのじけんが　おこった　ばしょは、ある　やまにある　しずかで　へいわな　どうぶつのむらだった。<br>
 The place the incident occurred was a certain peaceful village of animals.
 
-ほうこくによると、コンコンほうせきてんの　しゃちょう　である　キタキツネのゴンきちが、なにものかによって　さつがいされた　ということだ。
+ほうこくによると、コンコンほうせきてんの　しゃちょう　である　キタキツネのゴンきちが、なにものかによって　さつがいされた　ということだ。<br>
 According to the report, the red fox Gonkichi (Renard Fox), the proprietor of the Konkon Jewelry Store (Foxy Jewelry), was killed by somebody.
 
-かれは、ソファーに　すわったままの　かっこうで　じゅうで　しんぞうを　うたれて　そくしのじょうたいで　あったらしい。
+かれは、ソファーに　すわったままの　かっこうで　じゅうで　しんぞうを　うたれて　そくしのじょうたいで　あったらしい。<br>
 It is said that, while he was sitting in his chair, he was shot in the heart and died immediately.
 
-はっけんしゃは、かれのむすこで　じなんの　ココンだった。
+はっけんしゃは、かれのむすこで　じなんの　ココンだった。<br>
 The one who discovered him was his first son, Kokon (Kit).
 
-じけんのあった　つぎの日とおもわれる　あさ11時ごろ、ココンは　ほうせきてんにきた。みせのいりぐちが　あいていて　かれは　はいることが　できた。
+じけんのあった　つぎの日とおもわれる　あさ11時ごろ、ココンは　ほうせきてんにきた。みせのいりぐちが　あいていて　かれは　はいることが　できた。<br>
 On what is thought to be the day after the incident, at around 11 AM, Kokon went to the jewelry store. He was able to open the shop's entrance and go inside.
 
-そして　おうせつまへ　いくと、むねに　ちのついた　ちちが　ソファーに　よこたわっているのを、はっけんし、すぐに　わたしのところへ　つうこくをしたということだ。
+そして　おうせつまへ　いくと、むねに　ちのついた　ちちが　ソファーに　よこたわっているのを、はっけんし、すぐに　わたしのところへ　つうこくをしたということだ。<br>
 Then, upon going to the parlor, he discovered his father, his chest covered with blood, lying on his chair, and went to my place, and broke the news.
 
-わたしは、すぐさま　ちゅうじつな　ぶかである　いぬの"おいどん"と　ともに　このじけんの　そうさにのりだすことにした。
+わたしは、すぐさま　ちゅうじつな　ぶかである　いぬの"おいどん"と　ともに　このじけんの　そうさにのりだすことにした。<br>
 I set out at once together with my faithful canine partner, Oidon (Andy), to investigate.
 
 ## Title screen

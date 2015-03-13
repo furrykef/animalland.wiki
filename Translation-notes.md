@@ -75,7 +75,7 @@ It is said that, while he was sitting in his chair, he was shot in the heart and
 The one who discovered him was his second son, Kokon (Kit).
 
 じけんのあった　つぎの日とおもわれる　あさ11時ごろ、ココンは　ほうせきてんにきた。みせのいりぐちが　あいていて　かれは　はいることが　できた。<br>
-On what is thought to be the day after the incident, at around 11 AM, Kokon went to the jewelry store. He was able to open the shop's entrance and go inside.
+On what is thought to be the day after the incident, at around 11 AM, Kokon went to the jewelry store. The entrance was open and he was able to go inside.
 
 そして　おうせつまへ　いくと、むねに　ちのついた　ちちが　ソファーに　よこたわっているのを、はっけんし、すぐに　わたしのところへ　つうこくをしたということだ。<br>
 Then, upon going to the parlor, he discovered his father, his chest covered with blood, lying on his chair, and went to my place, and broke the news.

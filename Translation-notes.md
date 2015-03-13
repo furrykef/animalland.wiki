@@ -60,7 +60,7 @@ In Japanese, the village isn't mentioned by a proper name; it's called "doubutsu
 Here is a fairly literal translation of the prologue text:
 
 ある日、わたしのところに　さつじんじけんが　とびこんできた。<br>
-One day, I wound up with a murder case. (Or, for a really literal translation: "A certain day, a murder case jumped at me.")
+One day, a murder case landed on my doorstep. (Or, for a really literal translation: "A certain day, a murder case jumped at me.")
 
 そのじけんが　おこった　ばしょは、ある　やまにある　しずかで　へいわな　どうぶつのむらだった。<br>
 The place the incident occurred was a certain peaceful mountain village of animals.
@@ -72,7 +72,7 @@ According to the report, the red fox Gonkichi (Renard Fox), the proprietor of th
 It is said that, while he was sitting in his chair, he was shot in the heart and died immediately.
 
 はっけんしゃは、かれのむすこで　じなんの　ココンだった。<br>
-The one who discovered him was his first son, Kokon (Kit).
+The one who discovered him was his second son, Kokon (Kit).
 
 じけんのあった　つぎの日とおもわれる　あさ11時ごろ、ココンは　ほうせきてんにきた。みせのいりぐちが　あいていて　かれは　はいることが　できた。<br>
 On what is thought to be the day after the incident, at around 11 AM, Kokon went to the jewelry store. He was able to open the shop's entrance and go inside.

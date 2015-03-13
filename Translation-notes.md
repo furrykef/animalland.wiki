@@ -51,37 +51,39 @@ The Japanese version says in English, "This is GRAVE MESSAGE for MSX USER'S by E
 I originally wanted to replace this with a full-screen splash screen with translation credits and the translation's homepage URL. But as I was hacking the title screen for a bugfix, I noticed how easy it would be to just put the URL under the copyright notice on the title screen. So I did. I decided the homepage would be sufficient to provide the translation credits, and that meant the splash screen would be largely superfluous. It seemed a good place to identify the translation's version number, though, so that's what I used it for.
 
 ## Prologue
-The prologue was in a region that had a very limited amount of space for text. However, I noticed that the Japanese wording had a lot of redundancy. After I cut it down, the translated text fit fine without having to be compressed or relocated.
+The prologue was in a region that had a very limited amount of space for text. However, I noticed that the Japanese wording was a bit verbose. After I cut it down, the translated text fit fine without having to be compressed or relocated.
 
 The prologue serves two purposes: to set the game's mood and to establish the basic facts of the case. So I worried much more about those two things than about producing an exact translation of the text.
 
-In Japanese, the village isn't mentioned by a proper name; it's called "doubutsu no mura", or "village of animals". It's not a big leap from there to Animalville. But if the village is Animalville, then what is Animal Land? The name Animal Land appears in the script once and only once (in a dialogue with Koala), and the phrase "doubutsu no mura" only appears here. I've decided Animalville is a city and Animal Land is like a state or country.
+I really agonized over this prologue. This and the ending were the two most critical bits of text in the game. The prologue is critical because it's the first words the player sees after the splash screen. The ending is critical because the entire game builds up to it. These two blocks of text held up the project a couple of weeks while I procrastinated on finishing them.
 
 Here is a fairly literal translation of the prologue text:
 
-ある日、わたしのところに　さつじんじけんが　とびこんできた。<br>
-One day, a murder case landed on my doorstep. (Or, for a really literal translation: "A certain day, a murder case jumped at me.")
+> ある日、わたしのところに　さつじんじけんが　とびこんできた。<br>
+> One day, a murder case landed on my doorstep. (Or, for a really literal translation: "A certain day, a murder case jumped at me.")
 
-そのじけんが　おこった　ばしょは、ある　やまにある　しずかで　へいわな　どうぶつのむらだった。<br>
-The place the incident occurred was a certain peaceful mountain village of animals.
+> そのじけんが　おこった　ばしょは、ある　やまにある　しずかで　へいわな　どうぶつのむらだった。<br>
+> The place the incident occurred was a certain peaceful mountain village of animals.
 
-ほうこくによると、コンコンほうせきてんの　しゃちょう　である　キタキツネのゴンきちが、なにものかによって　さつがいされた　ということだ。<br>
-According to the report, the red fox Gonkichi (Renard Fox), the proprietor of the Konkon Jewelry Store (Foxy Jewelry), was killed by somebody.
+> ほうこくによると、コンコンほうせきてんの　しゃちょう　である　キタキツネのゴンきちが、なにものかによって　さつがいされた　ということだ。<br>
+> According to the report, the red fox Gonkichi (Renard Fox), the proprietor of the Konkon Jewelry Store (Foxy Jewelry), was killed by somebody.
 
-かれは、ソファーに　すわったままの　かっこうで　じゅうで　しんぞうを　うたれて　そくしのじょうたいで　あったらしい。<br>
-It is said that, while he was sitting in his chair, he was shot in the heart and died immediately.
+> かれは、ソファーに　すわったままの　かっこうで　じゅうで　しんぞうを　うたれて　そくしのじょうたいで　あったらしい。<br>
+> It is said that, while he was sitting in his chair, he was shot in the heart and immediately died.
 
-はっけんしゃは、かれのむすこで　じなんの　ココンだった。<br>
-The one who discovered him was his second son, Kokon (Kit).
+> はっけんしゃは、かれのむすこで　じなんの　ココンだった。<br>
+> The one who discovered him was his second son, Kokon (Kit).
 
-じけんのあった　つぎの日とおもわれる　あさ11時ごろ、ココンは　ほうせきてんにきた。みせのいりぐちが　あいていて　かれは　はいることが　できた。<br>
-On what is thought to be the day after the incident, at around 11 AM, Kokon went to the jewelry store. The entrance was open and he was able to go inside.
+> じけんのあった　つぎの日とおもわれる　あさ11時ごろ、ココンは　ほうせきてんにきた。みせのいりぐちが　あいていて　かれは　はいることが　できた。<br>
+> On what is thought to be the day after the incident, at around 11 AM, Kokon went to the jewelry store. The entrance was open and he was able to go inside.
 
-そして　おうせつまへ　いくと、むねに　ちのついた　ちちが　ソファーに　よこたわっているのを、はっけんし、すぐに　わたしのところへ　つうこくをしたということだ。<br>
-Then, upon going to the parlor, he discovered his father, his chest covered with blood, lying on his chair, and went to my place, and broke the news.
+> そして　おうせつまへ　いくと、むねに　ちのついた　ちちが　ソファーに　よこたわっているのを、はっけんし、すぐに　わたしのところへ　つうこくをしたということだ。<br>
+> Then, upon going to the parlor, he discovered his father, his chest covered with blood, lying on his chair, and went to my place, and broke the news.
 
-わたしは、すぐさま　ちゅうじつな　ぶかである　いぬの"おいどん"と　ともに　このじけんの　そうさにのりだすことにした。<br>
-I set out at once together with my faithful canine partner, Oidon (Andy), to investigate.
+> わたしは、すぐさま　ちゅうじつな　ぶかである　いぬの"おいどん"と　ともに　このじけんの　そうさにのりだすことにした。<br>
+> I set out at once together with my faithful canine partner, Oidon (Andy), to investigate.
+
+Now, hopefully, you can see why I wasn't keen on a literal translation.
 
 ## Title screen
 This was a little troublesome. The Japanese title has the word "murder" at the bottom, while the English title has it at the top. This means the Japanese has the bottom half written in blood, while the English version has the top half in blood. The problem is, the background was originally colored with the Japanese ordering in mind. So I had to change the background a bit as well.

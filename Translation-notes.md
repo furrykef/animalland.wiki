@@ -63,7 +63,7 @@ Here is a fairly literal translation of the prologue text:
 One day, I wound up with a murder case. (Or, for a really literal translation: "A certain day, a murder case jumped at me.")
 
 そのじけんが　おこった　ばしょは、ある　やまにある　しずかで　へいわな　どうぶつのむらだった。<br>
-The place the incident occurred was a certain peaceful village of animals.
+The place the incident occurred was a certain peaceful mountain village of animals.
 
 ほうこくによると、コンコンほうせきてんの　しゃちょう　である　キタキツネのゴンきちが、なにものかによって　さつがいされた　ということだ。<br>
 According to the report, the red fox Gonkichi (Renard Fox), the proprietor of the Konkon Jewelry Store (Foxy Jewelry), was killed by somebody.
